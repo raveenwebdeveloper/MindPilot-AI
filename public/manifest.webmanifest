@@ -1,0 +1,14 @@
+{
+  "name": "MindPilot AI — AI Agents as a Service",
+  "short_name": "MindPilot AI",
+  "description": "Zero-SaaS AI Agent Studio with versioned prompts, local TF-IDF RAG, allowlisted tools, human approval gates & RunTraces.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#0284c7",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

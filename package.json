@@ -1,0 +1,31 @@
+{
+  "name": "mindpilot-ai-saas",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "MindPilot AI — Zero-SaaS AI Agents as a Service (Versioned Prompt Studio + Local TF-IDF Vector RAG + Safe Tool Gateway + Human Approval Gate + Prompt-Injection Guard + PostgreSQL Control Plane + React 19)",
+  "scripts": {
+    "dev": "vite",
+    "dev:api": "node --watch server/src/index.js",
+    "db:migrate": "node server/src/migrate.js",
+    "db:seed": "node server/src/seed.js",
+    "build": "vite build",
+    "start": "node server/src/index.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.2.3",
+    "express": "^4.22.1",
+    "express-rate-limit": "^7.5.1",
+    "helmet": "^8.1.0",
+    "lucide-react": "^0.469.0",
+    "pg": "^8.16.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.3.5"
+  }
+}
